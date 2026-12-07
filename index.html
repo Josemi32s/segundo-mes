@@ -14,7 +14,7 @@
       property="og:description"
       content="Ponte auriculares y acorta la distancia. Felices dos meses."
     />
-    <!-- Sustituye URL_PUBLICA_FINAL por tu dominio HTTPS definitivo antes de compartir por WhatsApp -->
+    <!-- Portada definitiva para la vista previa de WhatsApp -->
     <meta
       property="og:image"
       content="https://josemi32s.github.io/segundo-mes/assets/og-preview.jpg"
@@ -3287,8 +3287,8 @@
         bgMusicUrl: "./assets/cancion.mp3",
 
         // Canal secreto de ntfy.sh para recibir avisos reales (vales y latidos).
-        // Cambia 'tu-canal-secreto-0812' por un nombre único tuyo y suscríbete en la app ntfy.
-        ntfyTopic: "tu-canal-secreto-0812",
+        // Debe coincidir exactamente con el nombre del canal en tu app ntfy.
+        ntfyTopic: "regalo-0812-m4d-sl9",
 
         // Opcional: si subes el proyecto a un repo público de GitHub, déjalo vacío "" para no exponer
         // tu teléfono; WhatsApp abrirá el selector de chat con el mensaje ya redactado.
@@ -4911,7 +4911,7 @@
         // Evitar spam de notificaciones push (1 aviso real cada 20s)
         const now = Date.now();
         const topic = (CONFIG.ntfyTopic || "").trim();
-        const isDemoTopic = !topic || topic === "regalo-0812-m4d-sl9";
+        const isDemoTopic = !topic || topic === "tu-canal-secreto-0812";
 
         if (!isDemoTopic && now - state.lastHeartbeatAt > 20000) {
           state.lastHeartbeatAt = now;
@@ -5112,7 +5112,7 @@
         triggerRomanticCelebration(0.5);
 
         const topic = (CONFIG.ntfyTopic || "").trim();
-        const isDemoTopic = !topic || topic === "regalo-0812-m4d-sl9";
+        const isDemoTopic = !topic || topic === "tu-canal-secreto-0812";
 
         if (!isDemoTopic) {
           try {
